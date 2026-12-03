@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-03T19:30:06+09:00",
+ "fetched_at": "2026-12-04T07:30:06+09:00",
  "dates": {
-  "2026-12-04": {
+  "2026-12-05": {
    "sites": {
     "yahoo": [],
     "ikyu": []
@@ -9,16 +9,6 @@
    "errors": {
     "yahoo": "HTTPError: HTTP Error 403: OK",
     "ikyu": "HTTPError: HTTP Error 403: OK"
-   }
-  },
-  "2026-12-05": {
-   "sites": {
-    "yahoo": [],
-    "ikyu": []
-   },
-   "errors": {
-    "yahoo": "blocked: HTTP 403（CDN がこの回線を拒否中。この実行では以降の日を取らない）",
-    "ikyu": "blocked: HTTP 403（CDN がこの回線を拒否中。この実行では以降の日を取らない）"
    }
   },
   "2026-12-06": {
