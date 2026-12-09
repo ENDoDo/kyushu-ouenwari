@@ -51,7 +51,7 @@
    "2027-03-27",
    "2027-03-28"
   ],
-  "checked_at": "2026-12-09T13:09:03+09:00",
+  "checked_at": "2026-12-09T15:12:54+09:00",
   "dates": {
    "2026-12-11": {
     "best": {},
@@ -729,7 +729,7 @@
       "coupon": 0,
       "date": "2027-01-09",
       "eff": 45472,
-      "left": 3,
+      "left": 2,
       "meal": "2食付",
       "plan": "【ワンちゃん1頭宿泊無料】ワンちゃんと楽しむドッグラン＆リゾートステイ 【部屋食BBQ】2027年1月～",
       "points": 928,
@@ -752,7 +752,7 @@
       "coupon": 0,
       "date": "2027-01-09",
       "eff": 45979,
-      "left": 3,
+      "left": 2,
       "meal": "2食付",
       "plan": "【ワンちゃん1頭宿泊無料】ワンちゃんとリゾートステイ 2027年1月〜 部屋食BBQ",
       "points": 421,
@@ -4147,16 +4147,16 @@
    }
   },
   "errors": {
-   "ikyu": 742,
+   "ikyu": 743,
    "jalan": 0,
-   "official": 0,
+   "official": 1,
    "rakuten": 0,
-   "yahoo": 870
+   "yahoo": 871
   },
   "last_error": {
    "ikyu": "RuntimeError: Mac 側の取得で失敗: blocked: HTTP 403（CDN がこの回線を拒否中。この実行では以降の日を取らない）",
    "jalan": "HTTPError: HTTP Error 503: Service Temporarily Unavailable",
-   "official": "HTTPError: HTTP Error 503: Service Unavailable",
+   "official": "HTTPError: HTTP Error 403: Forbidden",
    "rakuten": "HTTPError: HTTP Error 503: Service Unavailable",
    "yahoo": "RuntimeError: Mac 側の取得で失敗: blocked: HTTP 403（CDN がこの回線を拒否中。この実行では以降の日を取らない）"
   }
