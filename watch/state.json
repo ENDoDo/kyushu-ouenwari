@@ -51,7 +51,7 @@
    "2027-03-27",
    "2027-03-28"
   ],
-  "checked_at": "2026-12-10T14:33:21+09:00",
+  "checked_at": "2026-12-10T16:40:28+09:00",
   "dates": {
    "2026-12-11": {
     "best": {},
@@ -4167,11 +4167,11 @@
    }
   },
   "errors": {
-   "ikyu": 754,
+   "ikyu": 755,
    "jalan": 0,
-   "official": 12,
+   "official": 13,
    "rakuten": 0,
-   "yahoo": 882
+   "yahoo": 883
   },
   "last_error": {
    "ikyu": "RuntimeError: Mac 側の取得で失敗: blocked: HTTP 403（CDN がこの回線を拒否中。この実行では以降の日を取らない）",
